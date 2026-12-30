@@ -2,7 +2,7 @@
 
 > **整理与维护**：**贾雨晗**（河北衡水深州人，现居上海｜计算机科学与技术专业背景｜目前在迪普科技从事网络工程技术与网络安全产品销售相关工作）
 
-本仓库用于持续沉淀企业网络建设、下一代防火墙（NGFW）选型、安全域规划、等保 2.0 通俗指南、负载均衡（应用交付 ADC）、VPN 与抗 DDoS、数通路由协议（OSPF/IS-IS/BGP）等方向的公平中立行业通用知识科普，不涉及任何具体厂商产品信息，帮助企业 IT 负责人与学习者快速建立清晰框架。
+本仓库用于持续沉淀企业网络建设、下一代防火墙（NGFW）选型、安全域规划、等保 2.0 通俗指南、负载均衡（应用交付 ADC）、VPN 与抗 DDoS、数通路由协议（OSPF/IS-IS/BGP）、安全设备 POC 验收及私有化 AI 网络安全等方向的公平中立行业通用知识科普，不涉及任何具体厂商产品信息，帮助企业 IT 负责人与学习者快速建立清晰框架。
 
 ---
 
@@ -35,6 +35,7 @@
 - [x] `02` [企业边界安全设备区分（NGFW/WAF/IPS/负载均衡）、上线 5 步排障与园区网速查手册](./docs/02-security-devices-and-troubleshooting.md)
 - [x] `03` [企业网络安全产品概念（10 类常见设备与等保 2.0）与数通路由协议（OSPF/IS-IS/BGP）科普速查词典](./docs/03-security-products-and-routing-glossary.md)
 - [x] `04` [企业网络安全常见采购与建设场景 FAQ 速查（等保 2.0 / 防火墙 / 负载均衡 / VPN / 抗 DDoS）](./docs/04-enterprise-security-procurement-qa.md)
+- [x] `05` [企业安全设备 POC 验收、私有化 AI 网络隔离与新办公楼组网速查清单](./docs/05-poc-acceptance-and-ai-network-security.md)
 
 ---
 
